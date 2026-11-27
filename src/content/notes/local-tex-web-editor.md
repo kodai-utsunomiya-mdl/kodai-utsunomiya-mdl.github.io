@@ -20,13 +20,13 @@ Local TeX Web Editor edits TeX and Markdown projects on your Windows PC in a bro
 
 # Why this editor exists
 
-Local TeX Web Editor brings a browser editing workflow to the TeX Live installation on your computer.
+- **Compile without an app time limit.** [Overleaf's free plan has a compilation timeout](https://docs.overleaf.com/getting-started/free-and-premium-plans/plan-limits). This app runs TeX on your computer and sets no time limit on compilation, so long documents can keep compiling with your local resources. You can stop a run from the editor at any time.
 
-- Long documents can reach Overleaf's compilation time limit. Compiling on the computer allows work to continue with the available local resources. Multiline search also makes it possible to paste a block of prose or TeX code directly into the search field.
+- **A small download and a lightweight setup for writing.** [VS Code's desktop app uses Electron](https://code.visualstudio.com/docs/editor/whyvscode). This editor runs a compiled Go server and uses a tab in your existing browser; its download includes no separate browser engine. TeX completion, compilation, and PDF preview are built in and work without installing editor extensions. See the [measured app sizes](#app-files-and-storage).
 
-- VS Code provides a broad set of development features. For editing TeX documents, starting a full desktop development environment can add more features and memory use than the task needs. This editor brings document editing, compilation, and preview together in a browser window.
+- **Set up TeX from the app.** Choose **Home → Set up TeX…** to download and install the TeX programs and packages. The app selects the new environment when setup finishes, so you can create a sample and compile it. You can also select an existing TeX installation.
 
-Continuous PDF scrolling, SyncTeX, and Markdown preview support writing and reviewing documents while using the project files and TeX installation already on the computer.
+- **Use it for Markdown and everyday text editing.** Write notes and documentation in Markdown, or edit `.txt` files, code, and configuration files before installing TeX. Markdown supports visual editing, source editing, and preview. Multiline search lets you paste a block of prose or code directly into the search field.
 
 # Libraries
 
