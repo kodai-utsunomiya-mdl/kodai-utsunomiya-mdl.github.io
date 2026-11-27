@@ -12,6 +12,7 @@ Local TeX Web Editor edits TeX and Markdown projects on your Windows PC in a bro
 
 - https://apps.microsoft.com/detail/9P6QF32N19HG
 
+<br>
 
 ![Notes Admin UI](/uploads/2026-11-27T03-39-59-860Z-editor-tex-dark.png)
 
