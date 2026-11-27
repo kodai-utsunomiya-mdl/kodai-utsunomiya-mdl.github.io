@@ -4,7 +4,7 @@ description: 軽量な TeX のエディタを作成し，Microsoft Store にも�
 pubDate: 2026-11-19
 draft: false
 ---
-Local TeX Web Editor edits TeX and Markdown projects on your Windows PC in a browser. TeX compilation requires a TeX installation: choose Set up TeX… to install TinyTeX from the app, or select an existing TeX Live. No account or subscription is needed.
+Local TeX Web Editor edits TeX and Markdown projects on your PC in a browser. TeX compilation requires a TeX installation: choose Set up TeX… to install TinyTeX from the app, or select an existing TeX Live. No account or subscription is needed.
 
 - https://kodai-utsunomiya-mdl.github.io/Local-TeX-Web-Editor/
 
