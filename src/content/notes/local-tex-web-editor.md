@@ -30,6 +30,7 @@ Local TeX Web Editor edits TeX and Markdown projects on your PC in a browser. Te
 
 # Libraries
 
+- [Sparkle](https://sparkle-project.org/): macOS app updates (MIT)
 - [CodeMirror](https://codemirror.net/): editor (MIT)
 - [PDF.js](https://mozilla.github.io/pdf.js/): PDF display (Apache-2.0)
 - [markdown-it](https://github.com/markdown-it/markdown-it): Markdown rendering (MIT)
