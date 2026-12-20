@@ -16,9 +16,9 @@ Local TeX Web Editor is a free editor for documents and code on your computer. I
 
 <br>
 
-![Notes Admin UI](/uploads/2026-12-08T07-22-52-927Z-editor-tex-dark.png)
+![Notes Admin UI](/uploads/2026-12-20T07-58-51-438Z-editor-tex-dark.png)
 
-![Notes Admin UI](/uploads/2026-12-08T07-22-01-946Z-editor-markdown-dark.png)
+![Notes Admin UI](/uploads/2026-12-20T07-59-13-142Z-editor-markdown-dark.png)
 
 # Main features
 
